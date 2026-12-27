@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/AlphaGFX701/FilmBao/releases/download/v2.0.0-beta.4/FilmBao-2.0.0-beta.4-Icons-TH.mp4"><img src="media/FilmBao-Icons.png" width="100%" alt="Filmเบาเครื่อง • ชี้ไอคอนเพื่อดูที่มา กดดูคลิปสาธิตรุ่นทดลอง"></a>
+<a href="https://filmhaaf.vercel.app/#filmbao"><img src="media/FilmBao-Sandbox-updates.png" width="100%" alt="หน้าอัปเดตแอปของ Filmเบาเครื่อง ใน Sandbox แสดง Blender, OBS Studio และ PowerToys"></a>
 
 # Filmเบาเครื่อง
 
@@ -8,7 +8,7 @@
 
 </div>
 
-จำไอคอนได้ แต่จำชื่อแอปไม่ได้ใช่ไหม? ลองชี้เมาส์ที่รูปเพื่อดูว่ามาจากไหน แล้วค่อยตัดสินใจว่าจะอัปเดตแอปไหน หรือพักตัวไหนตอนเปิดเครื่อง
+[ลองเลือกแอปใน Sandbox](https://filmhaaf.vercel.app/#filmbao) เพื่อดูหน้าค้นหาและหน้าทบทวนก่อนอัปเดต ภาพนี้มาจาก Filmเบาเครื่อง รุ่นทดลอง ใช้ข้อมูลจำลองทั้งรายชื่อและหมายเลขรุ่น
 
 ## เลือกรุ่นสำหรับ Windows
 
@@ -38,6 +38,13 @@
 | **เริ่มพร้อมเครื่อง** | ดูว่างานเบื้องหลังเกี่ยวกับแอปใด เลือกพักรายการ แล้วลองคืนค่า |
 
 ไอคอนอาจมาจากโปรแกรม ตัวติดตั้ง แพ็กเกจ Windows หรือแอปที่เกี่ยวข้อง ถ้าไม่มีรูปเฉพาะ อาจเห็นไอคอนมาตรฐานของ Windows แทน รูปและรายการใน Sandbox อาจต่างจากเครื่องจริง ควรตรวจชื่อ ผู้เผยแพร่ และตำแหน่งไฟล์ด้วยทุกครั้ง
+
+<details>
+<summary>ดูหน้าทบทวนก่อนอัปเดตใน Sandbox</summary>
+
+![หน้าทบทวนสามแอปในโปรไฟล์ทดสอบ](media/FilmBao-Sandbox-review.png)
+
+</details>
 
 ## ใช้รุ่นเสถียร 1.2.0
 
