@@ -1,16 +1,31 @@
 <div align="center">
 
-<img src="media/filmbao.png" width="100%" alt="Filmเบาเครื่อง สำหรับ Windows x64 • เช็กอัปเดต พักแอปตอนเปิดเครื่อง หาไฟล์ใหญ่">
+<img src="media/filmbao.png" width="100%" alt="Filmเบาเครื่อง สำหรับ Windows x64 • จับป๊อปอัปด้วย Hunter ถอนโปรแกรม เก็บไฟล์ตกค้าง">
 
 <br><br>
 
-<a href="https://github.com/AlphaGFX701/FilmBao/releases/download/v1.1.2/FilmBao-1.1.2-Windows-x64.exe"><img src="media/download.png" width="344" alt="ดาวน์โหลด Filmเบาเครื่อง 1.1.2 สำหรับ Windows 64 บิต"></a>
+<a href="https://github.com/AlphaGFX701/FilmBao/releases/download/v1.2.0/FilmBao-1.2.0-Windows-x64.exe"><img src="media/download.png" width="344" alt="ดาวน์โหลด Filmเบาเครื่อง 1.2.0 สำหรับ Windows 64 บิต"></a>
 
-**[ดาวน์โหลด EXE](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.1.2/FilmBao-1.1.2-Windows-x64.exe)**　·　[📦 ZIP แบบพกพา](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.1.2/FilmBao-1.1.2-Windows-x64.zip)　·　[🔖 รุ่น 1.1.2](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.1.2)
+**[ดาวน์โหลด EXE](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.2.0/FilmBao-1.2.0-Windows-x64.exe)**　·　[📦 ZIP แบบพกพา](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.2.0/FilmBao-1.2.0-Windows-x64.zip)　·　[🔖 รุ่น 1.2.0](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.2.0)
 
-[🚀 วิธีเปิดใช้](#start)　 ·　 [🎬 คลิปสั้น 33 วิ](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.1.2/FilmBao-1.1.2-Short-TH-1080x1920.mp4)　 ·　 [📺 คลิปสอน 59 วิ](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.1.2/FilmBao-1.1.2-Guide-TH-1080p.mp4)
+[🚀 วิธีเปิดใช้](#start)　 ·　 [🎯 ดู Hunter ทำงานใน 28 วินาที](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.2.0/FilmBao-1.2.0-Hunter-TH-1080p.mp4)
 
 </div>
+
+## 🎯 ป๊อปอัปนี้มาจากแอปไหน?
+
+เปิด **ถอนโปรแกรม → เปิด Hunter** หรือคลิกขวารูปมาตรวัดข้างนาฬิกาแล้วเลือก **Hunter** ลากเป้าไปวางบนหน้าต่างที่สงสัยแล้วปล่อย ตรวจชื่อโปรแกรม ผู้เผยแพร่ และตำแหน่งไฟล์ กด **Esc** เพื่อยกเลิกได้
+
+![หน้า Hunter และการเล็งหน้าต่างจำลองในโปรไฟล์ทดสอบ](media/hunter.png)
+
+- 🖱️ **รู้ชื่อแอปแล้ว** ค้นหาแล้วคลิกขวาที่แถว เลือก **ถอนโปรแกรม…** หรือโฟกัสแถวแล้วกด **Delete**
+- 📁 **เจอไฟล์ใน Explorer** เปิดสวิตช์ **คลิกขวาใน File Explorer** ก่อน แล้วคลิกขวาที่ไฟล์ `.exe` หรือทางลัด `.lnk` เลือก **ถอนโปรแกรมด้วย Filmเบาเครื่อง…** บน Windows 11 อาจอยู่ใน **แสดงตัวเลือกเพิ่มเติม**
+- 🛡️ **ตรวจให้ตรงก่อนยืนยัน** สำรองข้อมูลสำคัญแล้วกด **ยืนยันถอนโปรแกรม** ทำตามตัวถอนของแอปหรือ Windows หากระบบขอสิทธิ์เพิ่มเติม ให้ตรวจชื่อผู้เผยแพร่ก่อนดำเนินการ
+- ♻️ **หลังถอน** เลือกไฟล์ที่ต้องการทีละรายการแล้วกด **ย้ายเข้าถังรีไซเคิล** เริ่มต้นทุกช่องว่างอยู่ กด **เสร็จสิ้น** ได้เลยถ้าอยากเก็บไฟล์ทั้งหมด
+
+> Hunter ตรวจเจ้าของหน้าต่างใน Windows ป๊อปอัปจากเว็บกับโปรแกรมที่ใช้โฮสต์ร่วมกันอาจระบุแอปไม่ได้ ให้ตรวจที่เบราว์เซอร์หรือ **การตั้งค่า Windows → แอปที่ติดตั้ง** แอป Store, portable และตัวถอนบางรูปแบบอาจต้องจัดการผ่าน Windows หรือผู้ผลิตโดยตรง
+>
+> Film ตรวจเฉพาะไฟล์ชั่วคราวและบันทึก `.tmp`, `.cache` และ `.log` ที่มีอยู่ก่อนถอนในตำแหน่งติดตั้งที่ยืนยันเจ้าของได้ ไม่กวาด Registry หรือโฟลเดอร์ส่วนตัว ตัวถอนของผู้ผลิตอาจจัดการข้อมูลของแอปเอง หากรอรีสตาร์ตหรือยังยืนยันผลไม่ได้ ให้รอจนตัวถอนเดิมจบก่อน
 
 ## 🪽 เปิดเครื่องมา แอปไหนควรพัก?
 
@@ -29,7 +44,7 @@
 
 ## 🚀 เริ่มใช้งานบน Windows x64
 
-1. เลือก **[EXE](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.1.2/FilmBao-1.1.2-Windows-x64.exe)** แล้วเลือกโฟลเดอร์ใหม่สำหรับวางโปรแกรม หรือ **[ZIP](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.1.2/FilmBao-1.1.2-Windows-x64.zip)** แล้วกด **แตกไฟล์ทั้งหมด**
+1. เลือก **[EXE](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.2.0/FilmBao-1.2.0-Windows-x64.exe)** แล้วเลือกโฟลเดอร์ใหม่สำหรับวางโปรแกรม หรือ **[ZIP](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.2.0/FilmBao-1.2.0-Windows-x64.zip)** แล้วกด **แตกไฟล์ทั้งหมด**
 2. เปิด **Filmเบาเครื่อง.exe** รูปตัว F ติดปีกฟ้า เก็บไฟล์ทั้งหมดในโฟลเดอร์เดียวกัน
 3. ถ้าอยากให้แอปเริ่มแบบย่อทุกครั้งที่เข้าสู่ระบบ ไปที่ **ตั้งค่า → เปิดพร้อม Windows**
 
@@ -54,6 +69,8 @@
 
 **ย้ายโฟลเดอร์หรืออัปเดต Filmเบาเครื่องอย่างไร?**
 
+ปิดเมนูคลิกขวา Explorer ก่อนย้าย หากย้ายไปแล้ว เปิดหน้า **ถอนโปรแกรม** ในรุ่นใหม่แล้วปิดและเปิดสวิตช์เมนูอีกครั้ง
+
 ถ้าเปิดพร้อม Windows ไว้ ให้ปิดสวิตช์จากรุ่นเก่าก่อน เลือกออกจากโปรแกรมผ่านถาดระบบ แล้วเปิดรุ่นใหม่และเปิดสวิตช์อีกครั้งจากตำแหน่งใหม่
 
 </details>
@@ -62,5 +79,4 @@
 
 ภาพและคลิปใช้โปรไฟล์ทดสอบบน Windows ข้อมูลแอปและไฟล์ในตัวอย่างเป็นข้อมูลจำลอง รุ่นนี้ยังไม่ได้ลงลายเซ็นดิจิทัล
 
-[🔎 ตรวจค่า SHA-256](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.1.2/FilmBao-1.1.2-SHA256.txt)　·　[📥 ไฟล์ทั้งหมดของรุ่นนี้](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.1.2)　·　[🐛 แจ้งปัญหา](https://github.com/AlphaGFX701/FilmBao/issues/new)
-
+[🔎 ตรวจค่า SHA-256](https://github.com/AlphaGFX701/FilmBao/releases/download/v1.2.0/FilmBao-1.2.0-SHA256.txt)　·　[📥 ไฟล์ทั้งหมดของรุ่นนี้](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.2.0)　·　[🐛 แจ้งปัญหา](https://github.com/AlphaGFX701/FilmBao/issues/new)
